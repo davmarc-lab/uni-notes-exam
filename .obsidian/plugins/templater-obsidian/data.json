@@ -23,6 +23,11 @@
       "template": "snippets/Headers Finder.md",
       "insert_enabled": true,
       "create_enabled": false
+    },
+    {
+      "template": "snippets/Page Link.md",
+      "insert_enabled": true,
+      "create_enabled": false
     }
   ],
   "startup_templates": [],

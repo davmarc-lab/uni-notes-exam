@@ -3,5 +3,8 @@
   "enabledCssSnippets": [
     "definition",
     "math"
-  ]
+  ],
+  "theme": "moonstone",
+  "cssTheme": "Everforest Enchanted",
+  "nativeMenus": false
 }

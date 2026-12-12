@@ -1,0 +1,28 @@
+{
+  "clientId": "1493243390911844574",
+  "showVaultName": true,
+  "showFileName": true,
+  "showFileExtension": true,
+  "usePerFileTimer": false,
+  "customVaultName": "",
+  "showConnectionNotices": true,
+  "swapImages": true,
+  "buttons": [
+    {
+      "label": "",
+      "url": ""
+    },
+    {
+      "label": "",
+      "url": ""
+    }
+  ],
+  "paused": false,
+  "idleDetectionEnabled": false,
+  "idleTimeoutMinutes": 10,
+  "idleAction": "afk",
+  "excludePatterns": "",
+  "noFileText": "No file open",
+  "customDetailsFormat": "",
+  "customStateFormat": ""
+}

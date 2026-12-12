@@ -28,5 +28,13 @@
       ],
       "key": "H"
     }
+  ],
+  "templater-obsidian:snippets/Page Link.md": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "P"
+    }
   ]
 }
