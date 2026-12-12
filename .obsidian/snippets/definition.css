@@ -1,0 +1,5 @@
+.callout[data-callout="definition"] {
+  --callout-icon: lucide-book;
+  --callout-color: 221, 4, 252;
+  background-color: rgba(var(--callout-color), 0.07);
+}

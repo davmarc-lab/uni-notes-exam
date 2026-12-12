@@ -1,0 +1,10 @@
+/* Rendered math (Reading view & Live Preview) */
+.MathJax,
+mjx-container {
+    font-size: 1.25em;
+}
+
+/* Raw LaTeX while editing or in Source mode */
+.cm-s-obsidian span.cm-math {
+    font-size: 1em;
+}
