@@ -1,5 +1,8 @@
 <%*
-const files = app.vault.getMarkdownFiles();
+const excludedDirs = ["snippets/", "Welcome"];
+const files = app.vault.getMarkdownFiles().filter(file => 
+    !excludedDirs.some(dir => file.path.startsWith(dir))
+);
 const items = [];
 
 for (const file of files) {
@@ -16,9 +19,7 @@ for (const file of files) {
     }
 }
 
-const sorted = items.sort((a, b) => 
-    a.level - b.level
-);
+items.sort((a, b) => a.level - b.level);
 
 const chosen = await tp.system.suggester(
     (item) => item.display,
@@ -29,6 +30,12 @@ const chosen = await tp.system.suggester(
 
 if (chosen) {
     const alias = await tp.system.prompt("Link Display Name", chosen.heading);
-    tR += `[[${chosen.file}#${chosen.heading}|${alias}]]`;
+    if (alias !== null) {
+        if (alias.trim() !== "") {
+            tR += `[[${chosen.file}#${chosen.heading}|${alias}]]`;
+        } else {
+            tR += `[[${chosen.file}#${chosen.heading}]]`;
+        }
+    }
 }
 -%>

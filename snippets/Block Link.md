@@ -63,7 +63,7 @@ if (!chosen) return;
 
 // 3. Prompt for link display name (leaves blank to default to callout title)
 const promptHint = chosen.title ? `Leave empty for "${chosen.title}"` : "No callout title (leave empty for raw link)";
-const alias = await tp.system.prompt(`Link display name (${promptHint}):`, "");
+const alias = await tp.system.prompt(`Link display name (${promptHint}):`, chosen.title);
 if (alias === null) return;
 
 // 4. Read the chosen file fresh, append ^block-id to the callout header if missing, and save

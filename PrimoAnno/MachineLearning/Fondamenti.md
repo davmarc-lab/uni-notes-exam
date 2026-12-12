@@ -6,11 +6,11 @@
 > > Si utilizza **pattern** come sinonimo di data point.
 
 Diversi tipi di pattern:
-> [!note] Numerici
+> [!note] Numerici ^ed2rux
 > Sono valori associati a caratteristiche misurabili o conteggi, Tipicamente continui in ogni caso soggetti a ordinamento.
 >> [!tip] Rappresentabili come vettori numerici nello spazio multidimensionale.
 
-> [!note] Categorici
+> [!note] Categorici ^lobv65
 > sono valori associati a caratteristiche qualitative e alla presenza/assenza di una caratteristica, talvolta ordinati.
 >>[!tip] Gestiti da sistemi a regole e alberi di classificazione
 >
@@ -48,6 +48,9 @@ Diversi tipi di pattern:
 > Si apprende una **funzione** capace di eseguire il **mapping dallo spazio dei pattern allo spazio delle classi**.
 > 
 > Vedi [[Classificazione]]
+
+> [!definition] Classificazione Binaria ^82zwtf
+> Un problema di **classificazione binaria** assegna ad ogni [[Fondamenti#Pattern]] soltanto una di due [[#^6hd444|Classi]].
 
 > [!definition] Classe ^6hd444
 > Una **classe** è un insieme di pattern aventi proprietà comuni.
@@ -243,7 +246,7 @@ Una cella della matrice $(r,\,c)$ riporta il numero di casi in cui il sistema ha
 > [!tip] Idealmente la matrice dovrebbe essere diagonale: valori elevati fuori dalla diagonale indicano casi di errore
 
 ### Metriche per Classificazione Binaria
-Dato un [[#Classificazione|Classificatore]] **binario** e $T = P + N$ [[#Pattern]] da [[#^imtf0x|Classificare]] ($P$ positivi e $N$ negativi), il risultato può essere:
+Dato un [[#Classificazione|Classificatore]] [[#^82zwtf|Binario]] e $T = P + N$ [[#Pattern]] da [[#^imtf0x|Classificare]] ($P$ positivi e $N$ negativi), il risultato può essere:
 - > [!definition] True Positive (TP) ^b3iknd
   >Un [[#Pattern]] **positivo** è stato *correttamente* assegnato ai **positivi**
   
@@ -286,7 +289,7 @@ Dato un [[#Classificazione|Classificatore]] **binario** e $T = P + N$ [[#Pattern
 >> $$
 
 ### DET e ROC
-In un problema di [[Classificazione]] **binaria** i pattern possono essere predetti come positivi, o negativo, confrontando l'output della classe positiva con una soglia $t$.
+In un problema di [[Classificazione]] [[#^82zwtf|Binaria]] i pattern possono essere predetti come positivi, o negativo, confrontando l'output della classe positiva con una soglia $t$.
 > [!warning] Soglie restrittive elevate riducono i [[#^khr6lu|False Positive]] a discapito dei [[#^4fl4ja|False Negative]]
 > Viceversa soglie tolleranti (basse) riducono i [[#^4fl4ja|False Negative]] a discapito dei [[#^khr6lu|False Positive]]
 
@@ -371,7 +374,7 @@ Dopo l'addestramento il modello analizza lo stato del sistema e produce un allar
 I sistemi biometrici eseguono la **verifica dell'identità** $1$ a $1$ o **identificazione** $1$ a $N$ di un soggetto sulla base di una caratteristica fisica o comportamentale.
 
 > [!note] Verifica dell'identità
-> Viene assimilato ad un problema di [[Classificazione]] **binario**:
+> Viene assimilato ad un problema di [[Classificazione]] [[#^82zwtf|Binario]]:
 > - [[#^khr6lu|False Positive]] e [[#^4fl4ja|False negative]] prendono il nome di **False Acceptance** e **False Rejection**
 > - [[#^c65u5g|FPR]] e [[#^o9ro4i|FNR]] prendono il nome di **False Acceptance Rate** e **False Rejection Rate**
 
@@ -442,3 +445,22 @@ $$
 $$
 \text{AngularDistance}\pt{a,\,b} = \frac{\cos^{-1}\pt{\text{CosSimilarity}\pt{a,\,b}}}{\pi}
 $$
+
+# Probabilità
+## Probabilità Congiunta
+La **probabilità congiunta** è la probabilità che due o più eventi si verifichino.
+- **eventi qualsiasi**
+  $$
+  P\pt{A\cap B} = P(A) \cdot P\pt{B\,|\, A}
+  $$
+- **eventi indipendenti**, ovvero che un evento non influenza l'altro
+  $$
+  P\pt{A\cap B} = P(A) \cdot P(B)
+  $$
+# Distribuzioni
+## Distribuzione Binomiale
+Permette di calcolare con quale probabilità estraiamo $k$ palline rosse da un'urna contenente $n$ palline, se $p$ è la probabilità di estrarne una rossa in un singolo tentativo.
+$$
+P(x) = \binom{n}{k}\cdot p^{k}\cdot\pt{1-p}^{n-k}
+$$
+

@@ -134,15 +134,7 @@ $v$ e $a$, [[Fondamenti#^ilmvgm|Iperparametri]], devono essere scelti opportunam
 
 # SVM Multiclasse
 Per gestire più di due classi esistono diverse soluzioni:
-- **one against one**
-- **one against all**
-## One Against All
-Date $s$ [[Fondamenti#^6hd444|Classi]] $\vc{w_1}{w_s}$, per ogni [[Fondamenti#^6hd444|Classe]] $w_k$, si determina con SVM la **superficie di separazione** tra i [[Fondamenti#Pattern|Pattern]] di $w_k$ (etichettati a $+1$) da una parte, e i [[Fondamenti#Pattern|Pattern]] di tutte le rimanenti classi $w_h$, con $h \ne k$ ed etichettati a $-1$, dall'altra.
-
-Ottenendo così la funzione $D_k(x)$ che indica quanto $x$ è **distante** dalla **superficie decisionale** in direzione di $w_k$. Maggiore è $D_k(x)$ più confidenti siamo dell'appartenenza di $x$ a $w_k$.
-Al termine del **training**, si assegna il [[Fondamenti#Pattern|Pattern]] $x$ alla classe $k^*$ per cui è massima la distanza dalla [[Bayes#^uuqdkl|Superficie Decisionale]]:
-$$
-k^* = \argmax_{k}\pg{D_k(x)}
-$$
-> [!note] È necessario eseguire $s$ training SVM
+- [[Multiclassificatori#One Against One]]
+- [[Multiclassificatori#One Against All]]
+  > [!note] È necessario eseguire $s$ training SVM
 
