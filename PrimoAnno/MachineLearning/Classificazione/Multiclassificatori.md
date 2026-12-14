@@ -112,6 +112,20 @@ Per la crescita dell'albero a partire da un [[Fondamenti#^kbet23|Training Set]],
 
 Per la [[Classificazione]] di un nuovo [[Fondamenti#Pattern|Pattern]] si visita l'albero e una volta giunti ad una foglia, si [[Classificazione|Classifica]] il [[Fondamenti#Pattern|Pattern]] sulla base della [[Fondamenti#^6hd444|Classe]] più comune nel nodo: [[Multiclassificatori#Majority Vote Rule|Majority Vote Rule]].
 
+
+Per rendere maggiormente indipendenti i [[Classificazione|Classificatori]], per ogni nodo la scelta della **feature** migliore $k$ su cui **partizionare** non è fatta sull'interno insieme delle $d$ **feature** , ma su un sottoinsieme random di $d'$ **features**, tipicamente $d' = \sqrt d$.
+> [!warning] In assenza di questo accorgimento, noto come **feature bagging**
+> Molti tree sceglierebbero con elevata probabilità le stesse variabili (quelle più **discriminanti**).
+> > [!tip] Pertanto opera simultaneamente due tipi di *bagging*: uno sui [[Fondamenti#Pattern|Pattern]] del [[Fondamenti#^kbet23|Training Set]] e uno sulle *features*.
+> 
+> > [!note] Grazie al *bagging* le prestazioni possono essere stimate con tecnica *Out Of Bag (OOB)* che non richiede un [[Fondamenti#^9i1szx|Validation Set]] separato
+
+
+> [!note] Numero di Alberi
+> Il numero di tree, [[Fondamenti#^ilmvgm|Iperparametro]] `n_estimators`, in una forest varia generalmente da alcune centinaia ad alcune migliaia.
+> > [!warning] Aumentare `n_estimators` oltre al valore ottimale in genere non produce [[Fondamenti#Overfitting|Overfitting]].
+
+Gli alberi possono essere fatti crescere fino a quando lo split dei nodi termina **naturalmente** oppure imponendo una massima profondità, utilizzando l'[[Fondamenti#^ilmvgm|Iperparametro]] `max_depth`, ottenendo un effetto **regolarizzante** riducendo l'[[Fondamenti#Overfitting|Overfitting]].
 ## Apprendimento di un Albero CART
 Per ogni nodo l'algoritmo suddivide gli $m$ [[Fondamenti#Pattern|Pattern]] entranti del [[Fondamenti#^kbet23|Training Set]] in due sottoinsiemi **disgiunti** di dimensioni $m_{left}$ e $m_{right}$.
 
@@ -128,3 +142,4 @@ $$
 dove $p_i$ sono le **probabilità** delle [[Fondamenti#^6hd444|Classi]]
 > [!note] Le due metriche portano a risultati spesso molto simili
 
+# AdaBoost
