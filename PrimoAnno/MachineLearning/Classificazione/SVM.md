@@ -134,7 +134,7 @@ $v$ e $a$, [[Fondamenti#^ilmvgm|Iperparametri]], devono essere scelti opportunam
 
 # SVM Multiclasse
 Per gestire più di due classi esistono diverse soluzioni:
-- [[Multiclassificatori#One Against One]]
-- [[Multiclassificatori#One Against All]]
+- [[Multiclassificatori#One Against One|One Against One]]
+- [[Multiclassificatori#One Against All|One Against All]]
   > [!note] È necessario eseguire $s$ training SVM
 

@@ -7,7 +7,7 @@ Sia $V$ uno spazio di [[Fondamenti#Pattern|Pattern]] $d$-dimensionali e $W = \pg
 
 > [!definition] Probabilità a Priori ^bajqih
 > Per ogni $w_i\in W$, indichiamo con $P(w_i)$ la **probabilità a priori** di $w_i$, ovvero la probabilità, **indipendente dall'osservazione**, che il prossimo [[Fondamenti#Pattern|Pattern]] da classificare sia di classe $w_i$.
-> 
+>
 > > [!note]
 > > Possono essere estratte dalle percentuali dei *campioni* che nel [[Fondamenti#^kbet23|Training Set]] appartengono alle diverse [[Fondamenti#^6hd444|Classi]], o in caso di assenza di informazioni possono essere poste tutte uguali a zero
 

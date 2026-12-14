@@ -132,6 +132,13 @@ Le tecniche di **deep learning**, come le *Convolutional Neural Networks*, appre
 > [!definition] Addestramento Naturale
 > Addestramento continuo, attivo in working mode con coesistenza di [[#^p7uys8|Approccio Supervisionato]][[#^xri2zl|Non]]
 
+## Metodi
+> [!definition] Bagging ^xyutfg
+> Si applica lo stesso algoritmo di [[#^imtf0x|Classificazione]] su **porzioni diverse** del [[#^kbet23|Training Set]]
+
+> [!definition] Boosting ^8aqvl1
+> Si addestra il modello sugli **errori** commessi dai "predecessori"
+
 # Reinforcement Learning
 L'obiettivo è quello di apprendere un comportamento ottimale a partire dalle esperienze passate.
 
@@ -298,12 +305,12 @@ In un problema di [[Classificazione]] [[#^82zwtf|Binaria]] i pattern possono ess
 
 > [!definition] DET (Detection Error Tradeoff) ^zgb92v
 > Queste due curve possono essere condensate in una curva **DET (Detection Error Tradeoff)** che nasconde la soglia
-> ![[Pasted image 20261210121443.png]]
+> ![[Pasted image 20261210121443.png|400]]
 
 
 > [!definition] ROC (Receiver Operating Characteristic)
 > In ordinata riporta [[#^b3iknd|True Positive]] invece di [[#^4fl4ja|False Negative]]
-> ![[Pasted image 20261210121602.png]]
+> ![[Pasted image 20261210121602.png|400]]
 > > [!tip] Ribaltata verticalmente rispetto a [[#^zgb92v|DET]]
 
 #### Area Under Curve
@@ -463,4 +470,9 @@ Permette di calcolare con quale probabilità estraiamo $k$ palline rosse da un'u
 $$
 P(x) = \binom{n}{k}\cdot p^{k}\cdot\pt{1-p}^{n-k}
 $$
+## Distribuzione Multinormale
+$$
+f(x) = \frac{1}{\pt{2\pi}^\frac{d}{2}\cdot\ab{\Si}^{\half}}\cdot e^{-\half \pt{x-\mu}^t\cdot \Si[-1]\cdot\pt{x-\mu}}
+$$
+Dove $\ab{\Si}$ è il **determinante** della **matrice di covarianza**.
 

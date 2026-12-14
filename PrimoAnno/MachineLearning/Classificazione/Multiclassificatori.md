@@ -143,3 +143,49 @@ dove $p_i$ sono le **probabilità** delle [[Fondamenti#^6hd444|Classi]]
 > [!note] Le due metriche portano a risultati spesso molto simili
 
 # AdaBoost
+Appartiene alla famiglia dei metodi di [[Fondamenti#^8aqvl1|Boosting]], dove più [[Classificazione|Classificatori]], tipicamente deboli,  sono combinati per realizzare un [[Classificazione|Classificatore]] più forte.
+A differenza del [[Fondamenti#^xyutfg|Bagging]], l'apprendimento è **incrementale** e prevede di aggiungere a ogni iterazione un classificatore efficace sui **[[Fondamenti#Pattern|Pattern]] critici**.
+> [!note] Ad ogni iterazione
+> Si assegna un peso a ciascun [[Fondamenti#Pattern|Pattern]] del [[Fondamenti#^kbet23|Training Set]]. I [[Fondamenti#Pattern|Pattern]] [[Classificazione|Classificati]] erroneamente hanno peso maggiore e contribuiscono maggiormente nella scelta del prossimo [[Classificazione|Classificatore]].
+
+Al termine dell'addestramento, il [[Classificazione|Classificatore]] finale è la **media pesata** di quelli più deboli (weak):
+$$
+H(x) = \sign\pt{\sum_{t = \vc{1}{T}}\al[t]h^t(x)}
+$$
+dove:
+- $h(x) \to\pg{+1,\,-1}$ è il [[Classificazione|Classificatore]] introdotto all'iterazione $t$ e scelto tra i classificatori $h_j^t(x)$ disponibili all'iterazione $t$
+- $\al[t]$ è il peso del classificatore $h^t(x)$ nell'ambito del **multiclassificatore**
+## Scelta dei Pesi
+I pesi di ogni [[Fondamenti#Pattern|Pattern]] vengono aggiornati ad ogni iterazione tenendo conto dell'errore dei [[Classificazione|Classificatori]], calcolato come:
+$$
+\al[t] = \half\ln\pt{\frac{1-\red{\eps[t]}}{\red{\eps[t]}}}
+$$
+dove $\red{\eps[t]} = \min \eps_j$:
+$$
+\eps_j = \sum_{i = \vc{1}{n}}{w_i}^t\cdot I\pt{{h_j}^t(x_i) \ne y_i} \\
+I = \begin{cases}
+1 & \text{cond = true} \\
+0 & \text{altrimenti}
+\end{cases}
+$$
+
+> [!note] Il *peso* ($\al[t]$) aumenta esponenzialmente quando l'errore si avvicina a $0$ e diventa negativo se l'errore è superiore e $0.5$
+> ![[Pasted image 20261214102330.png|269x236]]
+
+Successivamente vengono aggiornati i pesi:
+$$
+{w_i}^{t+1} = {w_i}^t\cdot e^z \qquad \text{dove } z = -\al[t]y_ih^t\pt{x-i} \\
+y_ih^t(x_i) = \begin{cases}
+1 & \text{se il pattern è completamente classificato} \\
+-1 & \text{altrimenti} \\
+\end{cases}
+$$
+> [!note] 
+> - ${w_i}^{t+1}$ aumenta se $z > 0$: $\al[t]$ *positivo* e [[Classificazione]] **errata**, oppure $\al[t]$ *negativo* e [[Classificazione]] **corretta**
+> - ${w_i}^{t+1}$ diminuisce se $z < 0$: nei due casi complementari
+
+# Gradient Boosting
+È una tecnica di [[Fondamenti#^8aqvl1|Boosting]] che invece di assegnare peso maggiore agli **hard examples**, cerca di addestrare i **nuovi weak models** sui **residuali** di errore prodotti dai predecessori.
+
+> [!note] L'implementazione più semplice si applica al caso di **[[Regressione]] con loss MSE**
+

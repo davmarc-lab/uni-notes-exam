@@ -2,7 +2,8 @@
   "showRibbon": false,
   "enabledCssSnippets": [
     "definition",
-    "math"
+    "math",
+    "images"
   ],
   "theme": "moonstone",
   "cssTheme": "Everforest Enchanted",
