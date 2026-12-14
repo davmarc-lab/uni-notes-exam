@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PrimoAnno/MachineLearning/Clustering/Centroid Based Clustering.md",
+                "file": "PrimoAnno/MachineLearning/Riduzione Dimensionalità/t-SNE.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Centroid Based Clustering"
+              "title": "t-SNE"
             }
           }
         ],
@@ -98,7 +98,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "ac8358e7b39ec8a0",
@@ -114,7 +115,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "PrimoAnno/MachineLearning/Classificazione/Multiclassificatori.md",
+                "file": "PrimoAnno/MachineLearning/Riduzione Dimensionalità/t-SNE.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -176,7 +177,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "PrimoAnno/MachineLearning/Classificazione/Multiclassificatori.md",
+                "file": "PrimoAnno/MachineLearning/Riduzione Dimensionalità/t-SNE.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -204,31 +205,40 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "c3806a57081fde77",
+  "active": "50b3a85f3223ebd0",
   "lastOpenFiles": [
+    "assets/t-SNE-1797282158246.webp",
+    "PrimoAnno/MachineLearning/Riduzione Dimensionalità/LDA.md",
     "PrimoAnno/MachineLearning/Clustering/Centroid Based Clustering.md",
+    "PrimoAnno/MachineLearning/Riduzione Dimensionalità/Riduzione Dimensionalità.md",
+    "PrimoAnno/MachineLearning/Riduzione Dimensionalità/PCA.md",
+    "assets/LDA-1797281184883.webp",
+    "assets/PCA-1797280971448.webp",
+    "assets/PCA-1797280946986.webp",
+    "assets/PCA-1797279609185.webp",
+    "PrimoAnno/MachineLearning/Riduzione Dimensionalità/Untitled.md",
+    "PrimoAnno/MachineLearning/Riduzione Dimensionalità/t-SNE.md",
+    "PrimoAnno/MachineLearning/Regressione/Lineare.md",
+    "PrimoAnno/MachineLearning/Regressione/Regressione.md",
+    "PrimoAnno/MachineLearning/Regressione/Non Lineare.md",
+    "PrimoAnno/MachineLearning/Riduzione Dimensionalità",
     "PrimoAnno/MachineLearning/Fondamenti.md",
     "PrimoAnno/MachineLearning/Clustering/Clustering Gerarchico.md",
     "PrimoAnno/MachineLearning/Classificazione/Classificazione.md",
     "PrimoAnno/MachineLearning/Classificazione/Multiclassificatori.md",
     "PrimoAnno/MachineLearning/Clustering/Clustering.md",
-    "PrimoAnno/MachineLearning/Regressione/Regressione.md",
     "PrimoAnno/MachineLearning/Clustering",
-    "PrimoAnno/MachineLearning/Regressione/Non Lineare.md",
     "assets/Non Lineare-1797261958823.webp",
     "PrimoAnno/MachineLearning/Classificazione/Bayes.md",
     "assets/Non Lineare-1797260107678.webp",
     "assets/Non Lineare-1797260106264.webp",
     "assets/Non Lineare-1797259855280.webp",
     "PrimoAnno/MachineLearning/Classificazione/SVM.md",
-    "PrimoAnno/MachineLearning/Regressione/Lineare.md",
-    "PrimoAnno/MachineLearning/Riduzione Dimensionalità.md",
     "PrimoAnno/MachineLearning/Regressione/Untitled.md",
     "PrimoAnno/MachineLearning/Classificazione/Nearest Neighbor.md",
     "PrimoAnno/MachineLearning/Regressione",
     "assets/Pasted image 20261214102330.png",
     "assets/Pasted image 20261214102320.png",
-    "assets/Pasted image 20261214102302.png",
     "snippets/Headers Finder.md",
     "PrimoAnno/MachineLearning/Deep Learning.md",
     "PrimoAnno/MachineLearning/Intro.md",
@@ -236,21 +246,12 @@
     "PrimoAnno/MachineLearning/Machine Learning.md",
     "snippets/Block Link.md",
     "snippets/Page Link.md",
-    "snippets/Definition Callout.md",
-    "snippets/Example Callout.md",
     "snippets/Headers Finder.md~",
     "PrimoAnno/MachineLearning/Classificazione",
     "snippets/Block Link.md~",
     "Welcome.md~",
-    "assets/Pasted image 20261210195759.png",
-    "snippets/Note Callout.md",
-    "\" + chosen.file + \".md",
-    "assets/Pasted image 20261210184544.png",
-    "assets/Pasted image 20261210121602.png",
     "preamble.sty~",
     "preamble.sty",
-    "snippets/Tip Callout.md",
-    "snippets",
-    "Untitled"
+    "snippets"
   ]
 }

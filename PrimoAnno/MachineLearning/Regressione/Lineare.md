@@ -1,10 +1,10 @@
 Nella [[Regressione]] se la **dipendenza** dei parametri è **lineare** si parla di **regressione lineare**.
 # Simple Linear Regression
 > [!note] 
-> La [[Regressione]] lineare minimizza le **distanze verticali** dall'[[SVM#^y6s7p7|Iperpiano]] e non le [[Fondamenti#Distanza Euclidea|Distanze Euclidee]], come in [[Riduzione Dimensionalità#PCA|PCA]].
+> La [[Regressione]] lineare minimizza le **distanze verticali** dall'[[SVM#^y6s7p7|Iperpiano]] e non le [[Fondamenti#Distanza Euclidea|Distanze Euclidee]], come in [[PCA]].
 > 
 > Ciò è conseguenza del fatto che le [[Regressione#^le3hoi|Variabili Indipendenti]] e [[Regressione#^zrorl0|Dipendenti]] non hanno uno **ruolo simmetrico**.
-> > [!warning] Nel caso di *nuvole di punti geometrici* le coordinate hanno lo stesso ruolo e [[Riduzione Dimensionalità#PCA|PCA fitting]] è preferibile
+> > [!warning] Nel caso di *nuvole di punti geometrici* le coordinate hanno lo stesso ruolo e [[PCA|PCA fitting]] è preferibile
 
 Dato un [[Fondamenti#^kbet23|Training Set]] contenente $n$ [[Fondamenti#Pattern|Pattern]] $\vc{\pt{x_1,\,y_1}}{\pt{x_n,\,y_n}}$, e la seguente dipendenza tra [[Regressione#^le3hoi|Variabile Indipendente]] e [[Regressione#^zrorl0|Dipendente]]:
 $$
