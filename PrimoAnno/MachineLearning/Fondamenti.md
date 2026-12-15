@@ -17,7 +17,7 @@ Diversi tipi di pattern:
 >Attraverso tecniche di **encoding** o **embedding** è possibile mapparli su numeri, e utilizzare modelli che operano su dati numerici.
 >>[!warning] Attenzione a ordinal encoding arbitrari che non preservano semantica
 
-> [!note] Sequenze
+> [!note] Sequenze ^o8t4f6
 >  Sono pattern sequenziali con relazioni spaziali o temporali, spesso di lunghezza variabile. La posizione nella sequenza e le relazioni con i predecessori e successori sono molto importanti.
 >> [!tip] Allineamento spaziale/temporale e "memoria" per tener conto del passato
 

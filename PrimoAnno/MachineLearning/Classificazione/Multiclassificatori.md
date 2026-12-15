@@ -108,7 +108,10 @@ In **Random Forest** i singoli [[Classificazione|Classificatori]] sono **decisio
 
 Esistono diversi tipi di alberi, quello standard è **CART**: è un **albero binario** in cui ogni nodo divide i [[Fondamenti#Pattern|Pattern]] del [[Fondamenti#^kbet23|Training Set]] assegnandoli ai due nodi figli; questa suddivisione si basa sul confronto di una **singola feature** con una **soglia**.
 
-Per la crescita dell'albero a partire da un [[Fondamenti#^kbet23|Training Set]], si sceglie in modo greedy ad ogni livello **la coppia che meglio separa le [[Fondamenti#^6hd444|Classi]]**.
+> [!note] 
+> Per la crescita dell'albero a partire da un [[Fondamenti#^kbet23|Training Set]], si sceglie in modo greedy ad ogni livello **la coppia che meglio separa le [[Fondamenti#^6hd444|Classi]]**.
+> 
+> > [!tip] Vedi [[Multiclassificatori#Apprendimento di un Albero CART|Apprendimento di un Albero CART]]
 
 Per la [[Classificazione]] di un nuovo [[Fondamenti#Pattern|Pattern]] si visita l'albero e una volta giunti ad una foglia, si [[Classificazione|Classifica]] il [[Fondamenti#Pattern|Pattern]] sulla base della [[Fondamenti#^6hd444|Classe]] più comune nel nodo: [[Multiclassificatori#Majority Vote Rule|Majority Vote Rule]].
 

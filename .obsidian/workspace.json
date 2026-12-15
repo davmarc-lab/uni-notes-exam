@@ -4,39 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "2f16b93cfc1288d4",
+        "id": "20937b8101b20c07",
         "type": "tabs",
         "children": [
           {
-            "id": "50e6afa181a7ccd1",
+            "id": "a394878108545c69",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "PrimoAnno/MachineLearning/Fondamenti.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Fondamenti"
-            }
-          },
-          {
-            "id": "50b3a85f3223ebd0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "PrimoAnno/MachineLearning/Riduzione Dimensionalità/t-SNE.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "t-SNE"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -70,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "loss func",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -98,8 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "ac8358e7b39ec8a0",
@@ -115,7 +95,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "PrimoAnno/MachineLearning/Riduzione Dimensionalità/t-SNE.md",
+                "file": "PrimoAnno/MachineLearning/Reti Neurali/MLP.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -134,7 +114,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "PrimoAnno/MachineLearning/Classificazione/Multiclassificatori.md",
+                "file": "PrimoAnno/MachineLearning/Reti Neurali/MLP.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -186,7 +166,8 @@
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -202,56 +183,57 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "math-plotter:Insert Function Plot": false
     }
   },
-  "active": "50b3a85f3223ebd0",
+  "active": "c3806a57081fde77",
   "lastOpenFiles": [
-    "assets/t-SNE-1797282158246.webp",
-    "PrimoAnno/MachineLearning/Riduzione Dimensionalità/LDA.md",
+    "PrimoAnno/Linguistica Formale",
+    "PrimoAnno/MachineLearning/Reti Neurali/Untitled.md",
+    "PrimoAnno/MachineLearning/Reti Neurali/MLP.md",
+    "PrimoAnno/MachineLearning/Reti Neurali/Reti Neurali.md",
+    "PrimoAnno/MachineLearning/Riduzione Dimensionalità/t-SNE.md",
     "PrimoAnno/MachineLearning/Clustering/Centroid Based Clustering.md",
+    "PrimoAnno/MachineLearning/Clustering/Clustering.md",
     "PrimoAnno/MachineLearning/Riduzione Dimensionalità/Riduzione Dimensionalità.md",
+    "PrimoAnno/MachineLearning/Riduzione Dimensionalità/LDA.md",
     "PrimoAnno/MachineLearning/Riduzione Dimensionalità/PCA.md",
+    "PrimoAnno/MachineLearning/Regressione/Non Lineare.md",
+    "PrimoAnno/MachineLearning/Regressione/Lineare.md",
+    "PrimoAnno/MachineLearning/Regressione/Regressione.md",
+    "PrimoAnno/MachineLearning/Classificazione/Multiclassificatori.md",
+    "assets/Reti Neurali-1797326110914.webp",
+    "PrimoAnno/MachineLearning/Deep Learning/NLP.md",
+    "PrimoAnno/MachineLearning/Fondamenti.md",
+    "PrimoAnno/MachineLearning/Deep Learning/CNN.md",
+    "PrimoAnno/MachineLearning/Deep Learning/RNN.md",
+    "PrimoAnno/MachineLearning/Deep Learning/Reinforcement Learning.md",
+    "PrimoAnno/MachineLearning/Reti Neurali/Approfondimenti.md",
+    "PrimoAnno/MachineLearning/Machine Learning.md",
+    "PrimoAnno/MachineLearning/Intro.md",
+    "PrimoAnno/MachineLearning/Deep Learning",
+    "PrimoAnno/MachineLearning/Reti Neurali",
+    "assets/t-SNE-1797282158246.webp",
     "assets/LDA-1797281184883.webp",
     "assets/PCA-1797280971448.webp",
     "assets/PCA-1797280946986.webp",
     "assets/PCA-1797279609185.webp",
     "PrimoAnno/MachineLearning/Riduzione Dimensionalità/Untitled.md",
-    "PrimoAnno/MachineLearning/Riduzione Dimensionalità/t-SNE.md",
-    "PrimoAnno/MachineLearning/Regressione/Lineare.md",
-    "PrimoAnno/MachineLearning/Regressione/Regressione.md",
-    "PrimoAnno/MachineLearning/Regressione/Non Lineare.md",
     "PrimoAnno/MachineLearning/Riduzione Dimensionalità",
-    "PrimoAnno/MachineLearning/Fondamenti.md",
     "PrimoAnno/MachineLearning/Clustering/Clustering Gerarchico.md",
     "PrimoAnno/MachineLearning/Classificazione/Classificazione.md",
-    "PrimoAnno/MachineLearning/Classificazione/Multiclassificatori.md",
-    "PrimoAnno/MachineLearning/Clustering/Clustering.md",
     "PrimoAnno/MachineLearning/Clustering",
     "assets/Non Lineare-1797261958823.webp",
     "PrimoAnno/MachineLearning/Classificazione/Bayes.md",
     "assets/Non Lineare-1797260107678.webp",
     "assets/Non Lineare-1797260106264.webp",
     "assets/Non Lineare-1797259855280.webp",
-    "PrimoAnno/MachineLearning/Classificazione/SVM.md",
-    "PrimoAnno/MachineLearning/Regressione/Untitled.md",
-    "PrimoAnno/MachineLearning/Classificazione/Nearest Neighbor.md",
     "PrimoAnno/MachineLearning/Regressione",
-    "assets/Pasted image 20261214102330.png",
-    "assets/Pasted image 20261214102320.png",
-    "snippets/Headers Finder.md",
-    "PrimoAnno/MachineLearning/Deep Learning.md",
-    "PrimoAnno/MachineLearning/Intro.md",
-    "PrimoAnno/MachineLearning/Reti Neurali.md",
-    "PrimoAnno/MachineLearning/Machine Learning.md",
-    "snippets/Block Link.md",
-    "snippets/Page Link.md",
     "snippets/Headers Finder.md~",
     "PrimoAnno/MachineLearning/Classificazione",
     "snippets/Block Link.md~",
     "Welcome.md~",
-    "preamble.sty~",
-    "preamble.sty",
-    "snippets"
+    "preamble.sty~"
   ]
 }

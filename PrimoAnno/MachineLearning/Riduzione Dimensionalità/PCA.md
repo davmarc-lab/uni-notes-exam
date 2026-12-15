@@ -1,5 +1,10 @@
 > [!note] Principal Component Analysis
 
+> [!note] Obiettivo
+> [[#^xef765|Proiettare]] i dati in uno spazio ridotto **preservando al massimo** l'informazione, ovvero **preservando al massimo** la **varianza globale** individuando come nuovi assi gli **autovettori** della matrice di covarianza associati ai $k$ autovalori più grandi
+
+
+
 Esegue un **mapping** lineare con l'obiettivo di **preservare** al massimo l'informazione dei [[Fondamenti#Pattern|Pattern]].
 
 Dato un [[Fondamenti#^kbet23|Training Set]] $TS = \pg{x_i \in \Re^d,\,i = \vc{1}{n}}$, siano:

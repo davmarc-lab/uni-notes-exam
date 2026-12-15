@@ -1,5 +1,10 @@
 > [!note] Linear Discriminant Analysis
 
+> [!note] Obiettivo
+> [[#^xef765|Proiettare]] i dati massimizzando la **separabilità delle classi**, minimizzando la **dispersione interna** a ciascuna classe e massimizzando la **separazione** tra i centroidi delle classi.
+> 
+
+
 Mentre [[PCA]] privilegia le dimensioni che **rappresentano al meglio** un [[Fondamenti#Pattern|Pattern]], **LDA** privilegia le dimensioni che **discriminano** al meglio i [[Fondamenti#Pattern|Pattern]] del [[Fondamenti#^kbet23|Training Set]].
 
 Riduzione di dimensionalità **lineare** e [[Fondamenti#^p7uys8|Supervisionata]] il cui **obiettivo** è quello di **massimizzare** la *separazione tra le classi*.
