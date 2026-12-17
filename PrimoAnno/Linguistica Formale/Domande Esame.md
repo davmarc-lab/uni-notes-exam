@@ -233,7 +233,7 @@ Si distinguono i casi corrispondenti agli operatori dell'algebra delle espressio
 - **Concatenazione** $RS$, ovvero $L(RS) = L(R) \cdot L(S)$
   ![[Domande Esame-1797416489732.webp|204x35]]
 - **Chiusura di Kleene** $R^*$, ovvero $L(R^*) = (L(R))^*$
-  ![[Domande Esame-1797416523164.webp|358x145]]
+  ![[Domande Esame-1797416523164.webp|202x82]]
 # 2025
 ## DFA equivalente da NFA
 Si applica la **costruzione a sottoinsiemi**.
