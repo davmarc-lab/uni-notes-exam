@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PrimoAnno/MachineLearning/Reti Neurali/MLP.md",
+                "file": "PrimoAnno/MachineLearning/Reti Neurali/Approfondimenti.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MLP"
+              "title": "Approfondimenti"
             }
           }
         ]
@@ -100,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "PrimoAnno/MachineLearning/Reti Neurali/MLP.md",
+                "file": "PrimoAnno/MachineLearning/Reti Neurali/Approfondimenti.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -171,8 +171,7 @@
               "title": "Outline"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -193,9 +192,14 @@
   },
   "active": "a394878108545c69",
   "lastOpenFiles": [
-    "PrimoAnno/Linguistica Formale/Domande Esame.md",
-    "PrimoAnno/MachineLearning/Reti Neurali/MLP.md",
+    "PrimoAnno/MachineLearning/Clustering/Centroid Based Clustering.md",
+    "PrimoAnno/MachineLearning/Reti Neurali/Approfondimenti.md",
+    "PrimoAnno/MachineLearning/Reti Neurali/Untitled 1.base",
+    "PrimoAnno/MachineLearning/Reti Neurali/Untitled.base",
     "PrimoAnno/MachineLearning/Reti Neurali/Reti Neurali.md",
+    "PrimoAnno/MachineLearning/Reti Neurali/MLP.md",
+    "assets/MLP-1797618983726.webp",
+    "PrimoAnno/Linguistica Formale/Domande Esame.md",
     "assets/Pasted image 20261209181821.png",
     "assets/Pasted image 20261210195759.png",
     "assets/Pasted image 20261214102320.png",
@@ -206,14 +210,12 @@
     "assets/Domande Esame-1797416489732.webp",
     "assets/Domande Esame-1797416463830.webp",
     "assets/Domande Esame-1797416261517.webp",
-    "assets/Domande Esame-1797416233324.webp",
     "PrimoAnno/MachineLearning/Riduzione Dimensionalità/Riduzione Dimensionalità.md",
     "PrimoAnno/MachineLearning/Riduzione Dimensionalità/PCA.md",
     "PrimoAnno/MachineLearning/Riduzione Dimensionalità/LDA.md",
     "PrimoAnno/Linguistica Formale",
     "PrimoAnno/MachineLearning/Reti Neurali/Untitled.md",
     "PrimoAnno/MachineLearning/Riduzione Dimensionalità/t-SNE.md",
-    "PrimoAnno/MachineLearning/Clustering/Centroid Based Clustering.md",
     "PrimoAnno/MachineLearning/Clustering/Clustering.md",
     "PrimoAnno/MachineLearning/Regressione/Non Lineare.md",
     "PrimoAnno/MachineLearning/Regressione/Lineare.md",
@@ -224,7 +226,6 @@
     "PrimoAnno/MachineLearning/Deep Learning/CNN.md",
     "PrimoAnno/MachineLearning/Deep Learning/RNN.md",
     "PrimoAnno/MachineLearning/Deep Learning/Reinforcement Learning.md",
-    "PrimoAnno/MachineLearning/Reti Neurali/Approfondimenti.md",
     "PrimoAnno/MachineLearning/Machine Learning.md",
     "PrimoAnno/MachineLearning/Intro.md",
     "PrimoAnno/MachineLearning/Deep Learning",
@@ -235,8 +236,6 @@
     "PrimoAnno/MachineLearning/Clustering",
     "PrimoAnno/MachineLearning/Regressione",
     "snippets/Headers Finder.md~",
-    "PrimoAnno/MachineLearning/Classificazione",
-    "snippets/Block Link.md~",
-    "Welcome.md~"
+    "PrimoAnno/MachineLearning/Classificazione"
   ]
 }

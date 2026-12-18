@@ -17,7 +17,7 @@ Con **forward propagation** si intende la propagazione delle informazioni in ava
 > $$
 > > [!tip] Gli ultimi due ($n_H$ e $s$) corrispondono ai pesi dei bias
 
-> [!note] Addestramento
+> [!note] Addestramento ^zwh7bw
 > L'addestramento di una [[Reti Neurali#^c9wi6e|Rete Neurale]] consiste nel **determinare il valore dei pesi** $w$ che determinano il **mapping desiderato** tra input e output.
 # Backpropagation
 Prima dell'inizio dell'addestramento **i pesi** sono inizializzati con valori **random in range specifici**.
@@ -71,3 +71,49 @@ Nella versione **online** i [[Fondamenti#Pattern|Pattern]] del [[Fondamenti#^kbe
 > > [!warning] Problemi di efficienza e robustezza
 
 La [[Fondamenti#Convergenza|Convergenza]] si valuta monitorando l'andamento del loss e l'accuratezza sul [[Fondamenti#^9i1szx|Validation Set]].
+## Stochastic Gradient Descent
+È l'approccio più utilizzato per implementare [[MLP#Backpropagation|Backpropagation]]: ad ogni epoca, gli $n$ [[Fondamenti#Pattern|Pattern]] del [[Fondamenti#^kbet23|Training Set]] sono **ordinati** in modo casuale e poi suddivisi, considerandoli sequenzialmente, in gruppi chiamati **mini-batch** di uguale dimensione $size_{mb}$.
+Se:
+- $size_{mb} = 1$ $\longrightarrow$  [[MLP#Versione Online|Versione Online]]
+- $size_{mb} = n$ $\longrightarrow$ **full batch**
+
+> [!note] I valori del gradiente
+> Sono **accumulati** in variabili temporanee, una per ciascun peso; l'aggiornamento dei pesi avviene solo quando tutti i [[Fondamenti#Pattern|Pattern]] di un **mini-batch** sono stati proessati.
+
+> [!note] 
+> Per ogni epoca, si prendono tutti i **mini-batch**.
+> Per ognuno di essi si resetta il gradiente, e si prendono i [[Fondamenti#Pattern|Pattern]] singolarmente effettuando il forward e il backward.
+> Una volta terminato un batch, si aggiornano i pesi, fino a quando non si valutano tutti i **mini-batch**.
+### Terminologia
+![[MLP-1797618983726.webp|282x204]]
+> [!note] Per epoca
+> Si intende la presentazione, una alla volta, alla rete di tutti i [[Fondamenti#Pattern|Pattern]] del [[Fondamenti#^kbet23|Training Set]].
+
+> [!note] Per iterazione
+> Si intende la presentazione, una alla volta, dei [[Fondamenti#Pattern|Pattern]] costituenti un **mini-batch** e il conseguentemente aggiornamento dei pesi.
+
+Invece $n / size_{mb}$ è il numero di iterazioni per epoca: se non intero all'ultima *iterazione* si processano meno [[Fondamenti#Pattern|Pattern]].
+> [!warning] Alcuni tool richiedono il numero totale di *iterazioni*
+> In questo caso il numero di epoche, non necessariamente intero, si calcola:
+> $$
+> num_{epoch} = \frac{num_{iter}\cdot size_{mb}}{n}
+> $$
+
+### Tarare il mini-batch size
+Definire il valore ottimale di $size_{mb}$ non è banale.
+> [!note] Se si considera la sola **efficienza**
+> Un valore maggiore di $size_{mb}$ aumenta la velocità dell' [[#^zwh7bw|Addestramento]] (meno aggiornamenti del gradiente e processing più efficiente di mini-batch grandi).
+> 
+> > [!warning] 
+> > $size_{mb}$ in modelli di grandi dimensioni è limitato dalla memoria sulla GPU
+
+> [!note] Relativamente alla **generalizzazione**
+> I modelli generalizzano maggiormente quando [[Fondamenti#Convergenza|Convergono]] a **flat minima**.
+> 
+> Mini-batch piccoli o di medie dimensioni sono più **esplorativi** e meno attratti da *sharp minima*, da cui con grandi mini-batch è difficile uscire.
+
+> [!note] $size_{mb}$ e il learning rate $\eta$ non sono *indipendenti*
+> In genere con mini-batch più grandi si può usare un learning rate più aggressivo grazie a un effetto *media* più forte nelle correzioni.
+> 
+> > [!tip] Alcuni propongono un aumento lineare di $\eta$ all'aumentare di $size_{mb}$
+

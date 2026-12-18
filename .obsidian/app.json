@@ -2,5 +2,8 @@
   "newFileLocation": "current",
   "alwaysUpdateLinks": true,
   "attachmentFolderPath": "assets",
-  "vimMode": false
+  "vimMode": false,
+  "userIgnoreFilters": [
+    "snippets/"
+  ]
 }

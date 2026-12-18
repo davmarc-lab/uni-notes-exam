@@ -43,7 +43,7 @@ Una delle funzioni di attivazione più utilizzate è la **sigmoide** nelle varia
 > \sigma'\pt{net} = \frac{\dd}{\dd net}\pt{\frac{1}{1 + e^{-net}}} = \frac{e^{-net}}{\pt{1 + e^{-net}}^2} = \si\pt{net}\pt{1- \si\pt{net}}
 > $$
 
-> [!note] Tangente Iperbolica
+> [!note] Tangente Iperbolica ^jwk5kw
 > Può essere ottenuta dalla [[#^mv1d8v|Sigmoide]] ($\red{\si}$) scalandola e traslandola
 > $$
 > f(net) = \tau(net) = 2\red{\si}\pt{2\cdot net}-1
